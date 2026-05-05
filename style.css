@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: rgb(0, 0, 0);
+  background: linear-gradient(135deg, #fff4e6, #ffd1a6);
+}
+header > img {
+  width: 80%;
+  height: auto;
+  justify-self: center;
+  grid-column: span 3;
+}
+header {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  grid-template-rows: auto auto;
+}
+nav {
+  background-color: rgb(243, 118, 9);
+  overflow: hidden;
+  grid-column: span 3;
+}
+nav > ul {
+  display: grid;
+  grid-auto-flow: column;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgb(243, 118, 9);
+  text-align: center;
+  justify-content: center;
+}
+nav > ul > li {
+  grid-column: span 1;
+}
+nav > ul > li > a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+nav > ul > li > a:hover {
+  background-color: rgb(255, 153, 102);
+}
+footer {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+}
+
+.copyright {
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 10px;
+  grid-column: span 1;
+  justify-content: center;
+  justify-self: center;
+  align-self: center;
+}
+#footer-logo {
+  grid-column: span 1;
+  width: 20%;
+}
+.promotion {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+}
+.promotion > h1 {
+  grid-column: span 3;
+  text-align: center;
+}
+#promotionimage {
+  grid-column: span 3;
+  height: 50vh;
+  justify-self: center;
+}
+.promotion > p {
+  grid-column: span 3;
+  text-align: center;
+}
+#link {
+  grid-column: span 3;
+  text-align: center;
+  justify-self: center;
+  padding: 10px 20px;
+  background-color: rgb(243, 118, 9);
+  color: white;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+#link:hover {
+  background-color: rgb(255, 153, 102);
+  color: black;
+}
+
+.infoboxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.infobox {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  grid-column: span 1;
+}
+.infobox > h2 {
+  margin-bottom: 10px;
+}
+.infobox > p {
+  line-height: 1.5;
+}
+.infobox > a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: rgb(243, 118, 9);
+  color: white;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+  justify-self: center;
+}
+.infobox > a:hover {
+  background-color: rgb(255, 153, 102);
+  color: black;
+}
+.infobox > img {
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 5px;
+}
